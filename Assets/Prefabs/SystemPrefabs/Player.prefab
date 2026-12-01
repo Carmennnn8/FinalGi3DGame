@@ -52,6 +52,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7015114402655598054, guid: 4a2fdd3cfdd274820a716e4d9599ea72, type: 3}
+      propertyPath: m_Size.x
+      value: 1.388916
+      objectReference: {fileID: 0}
+    - target: {fileID: 7015114402655598054, guid: 4a2fdd3cfdd274820a716e4d9599ea72, type: 3}
+      propertyPath: m_Size.z
+      value: 1.4427118
+      objectReference: {fileID: 0}
+    - target: {fileID: 7015114402655598054, guid: 4a2fdd3cfdd274820a716e4d9599ea72, type: 3}
+      propertyPath: m_Center.x
+      value: 0.016113281
+      objectReference: {fileID: 0}
+    - target: {fileID: 7015114402655598054, guid: 4a2fdd3cfdd274820a716e4d9599ea72, type: 3}
+      propertyPath: m_Center.z
+      value: 0.028644085
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
